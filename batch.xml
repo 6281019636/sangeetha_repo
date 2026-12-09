@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+            <class name="com.crm.pom.organisation.CreateOrgWithName"/>
+
+            <class name="com.crm.pom.organisation.CreateOrgwithIndustryAndType"/>
+
+            <class name="com.crm.pom.organisation.CreateOrgwithPhoneNo"/>
+
+            <class name="com.crm.pom.contacts.CreateContactWithName"/>
+
+            <class name="com.crm.pom.contacts.CreateContactWithOrg"/>
+
+            <class name="com.crm.pom.contacts.CreateContactWithSupportDate"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
