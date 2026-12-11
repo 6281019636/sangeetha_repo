@@ -18,7 +18,9 @@ public class CreateOrgwithPhoneNo extends ParameterExecution {
 
     @Test(groups= {"Sanity","Regression"},retryAnalyzer = com.crm.listenersUtility.RetryAnalyzerImplementation.class)
     public void createOrgWithPhoneNo() throws IOException {
-
+       String b=System.getProperty("browser");
+        System.out.println(b);
+        String e=System.getProperty("env","qa");
         JavaUtility jlib = new JavaUtility();
         ExcelUtility elib = new ExcelUtility();
 
