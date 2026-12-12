@@ -5,6 +5,7 @@ import java.io.IOException;
 
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import com.comcast.crm.generic.baseutility.ParameterExecution;
 import com.comcast.crm.generic.fileutility.ExcelUtility;
@@ -12,8 +13,8 @@ import com.comcast.crm.generic.webdriverutlity.JavaUtility;
 import com.comcast.crm.generic.webdriverutlity.UtilityClassOject;
 import com.comcast.crm.generic.webdriverutlity.WebDriverUtility;
 import com.comcast.crm.objectRepository.*;
-
-public class CreateOrgwithIndustryAndType extends ParameterExecution {
+@Listeners(com.crm.listenersUtility.ListenerImplementation.class)
+public class CreateOrgwithIndustryAndTypeTest extends ParameterExecution {
 
     @Test(groups = {"Sanity", "Regression"},retryAnalyzer = com.crm.listenersUtility.RetryAnalyzerImplementation.class)
     public void createOrgWithIndustryAndType() throws IOException {

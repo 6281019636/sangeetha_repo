@@ -14,8 +14,8 @@
         <parameter name="browser" value="chrome"/>
 
         <classes>
-            <class name="com.crm.vtiger.organisation.CreateOrgWithName"/>
-            <class name="com.crm.vtiger.organisation.CreateOrgwithIndustryAndType"/>
+            <class name="com.crm.vtiger.organisation.CreateOrgWithNameTest"/>
+            <class name="com.crm.vtiger.organisation.CreateOrgwithIndustryAndTypeTest"/>
         </classes>
     </test>
 
@@ -24,8 +24,8 @@
         <parameter name="browser" value="firefox"/>
 
         <classes>
-            <class name="com.crm.vtiger.organisation.CreateOrgwithPhoneNo"/>
-            <class name="com.crm.vtiger.contacts.CreateContactWithName"/>
+            <class name="com.crm.vtiger.organisation.CreateOrgwithPhoneNoTest"/>
+            <class name="com.crm.vtiger.contacts.CreateContactWithNameTest"/>
         </classes>
     </test>
 
@@ -34,8 +34,8 @@
         <parameter name="browser" value="edge"/>
 
         <classes>
-            <class name="com.crm.vtiger.contacts.CreateContactWithOrg"/>
-            <class name="com.crm.vtiger.contacts.CreateContactWithSupportDate"/>
+            <class name="com.crm.vtiger.contacts.CreateContactWithOrgTest"/>
+            <class name="com.crm.vtiger.contacts.CreateContactWithSupportDateTest"/>
         </classes>
     </test>
 

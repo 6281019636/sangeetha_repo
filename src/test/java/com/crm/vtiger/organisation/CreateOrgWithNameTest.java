@@ -5,6 +5,7 @@ import java.io.IOException;
 
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import com.comcast.crm.generic.fileutility.ExcelUtility;
@@ -17,8 +18,8 @@ import com.comcast.crm.objectRepository.OrgPage;
 
 import com.comcast.crm.generic.baseutility.BaseClass;
 import com.comcast.crm.generic.baseutility.ParameterExecution;
-
-public class CreateOrgWithName extends ParameterExecution{
+@Listeners(com.crm.listenersUtility.ListenerImplementation.class)
+public class CreateOrgWithNameTest extends ParameterExecution{
 
     @Test(groups = {"Smoke", "Sanity", "Regression"},retryAnalyzer = com.crm.listenersUtility.RetryAnalyzerImplementation.class)
     public void createOrgWithName() throws IOException {

@@ -4,53 +4,21 @@
   <listeners>
     <listener class-name="com.crm.listenersUtility.ListenerImplementation"/>
   </listeners>
-  <test thread-count="3" parallel="tests" name="EdgeTests(failed)">
-    <parameter name="browser" value="edge"/>
-    <classes>
-      <class name="com.crm.vtiger.contacts.CreateContactWithOrg">
-        <methods>
-          <include name="ConfigAM"/>
-          <include name="ConfigBM"/>
-          <include name="ConfigAC"/>
-          <include name="ConfigAS"/>
-          <include name="createContactWithOrg"/>
-          <include name="ConfigBC"/>
-          <include name="ConfigBS"/>
-        </methods>
-      </class> <!-- com.crm.vtiger.contacts.CreateContactWithOrg -->
-    </classes>
-  </test> <!-- EdgeTests(failed) -->
-  <test thread-count="3" parallel="tests" name="FirefoxTests(failed)">
-    <parameter name="browser" value="firefox"/>
-    <classes>
-      <class name="com.crm.vtiger.organisation.CreateOrgwithPhoneNo">
-        <methods>
-          <include name="ConfigAM"/>
-          <include name="ConfigBM"/>
-          <include name="ConfigAC"/>
-          <include name="ConfigAS"/>
-          <include name="createOrgWithPhoneNo"/>
-          <include name="ConfigBC"/>
-          <include name="ConfigBS"/>
-        </methods>
-      </class> <!-- com.crm.vtiger.organisation.CreateOrgwithPhoneNo -->
-      <class name="com.crm.vtiger.contacts.CreateContactWithName">
-        <methods>
-          <include name="ConfigAM"/>
-          <include name="ConfigBM"/>
-          <include name="createContactWithName"/>
-          <include name="ConfigAC"/>
-          <include name="ConfigAS"/>
-          <include name="ConfigBC"/>
-          <include name="ConfigBS"/>
-        </methods>
-      </class> <!-- com.crm.vtiger.contacts.CreateContactWithName -->
-    </classes>
-  </test> <!-- FirefoxTests(failed) -->
   <test thread-count="3" parallel="tests" name="ChromeTests(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="com.crm.vtiger.organisation.CreateOrgWithName">
+      <class name="com.crm.vtiger.organisation.CreateOrgwithIndustryAndTypeTest">
+        <methods>
+          <include name="ConfigAM"/>
+          <include name="createOrgWithIndustryAndType"/>
+          <include name="ConfigBM"/>
+          <include name="ConfigAC"/>
+          <include name="ConfigAS"/>
+          <include name="ConfigBC"/>
+          <include name="ConfigBS"/>
+        </methods>
+      </class> <!-- com.crm.vtiger.organisation.CreateOrgwithIndustryAndTypeTest -->
+      <class name="com.crm.vtiger.organisation.CreateOrgWithNameTest">
         <methods>
           <include name="ConfigAM"/>
           <include name="ConfigBM"/>
@@ -60,18 +28,7 @@
           <include name="ConfigBC"/>
           <include name="ConfigBS"/>
         </methods>
-      </class> <!-- com.crm.vtiger.organisation.CreateOrgWithName -->
-      <class name="com.crm.vtiger.organisation.CreateOrgwithIndustryAndType">
-        <methods>
-          <include name="ConfigAM"/>
-          <include name="ConfigBM"/>
-          <include name="createOrgWithIndustryAndType"/>
-          <include name="ConfigAC"/>
-          <include name="ConfigAS"/>
-          <include name="ConfigBC"/>
-          <include name="ConfigBS"/>
-        </methods>
-      </class> <!-- com.crm.vtiger.organisation.CreateOrgwithIndustryAndType -->
+      </class> <!-- com.crm.vtiger.organisation.CreateOrgWithNameTest -->
     </classes>
   </test> <!-- ChromeTests(failed) -->
 </suite> <!-- Failed suite [VtigerCrossBrowserSuite] -->
